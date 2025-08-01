@@ -38,7 +38,8 @@ export default defineConfig({
       {
         text: 'Form表单',
         items: [
-          { text: 'input', link: '../components/input.md' }
+          { text: 'input', link: '../components/input.md' },
+          { text: 'select', link: '../components/select.md' },
         ]
       }
     ],
