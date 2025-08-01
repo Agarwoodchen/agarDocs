@@ -40,6 +40,7 @@ export default defineConfig({
         items: [
           { text: 'input', link: '../components/input.md' },
           { text: 'select', link: '../components/select.md' },
+          { text: 'accordion', link: '../components/accordion.md' },
         ]
       }
     ],
