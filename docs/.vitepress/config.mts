@@ -9,11 +9,19 @@ export default defineConfig({
     nav: [
       { text: 'Home', link: '/' },
       { text: 'Examples', link: '../components/markdown-examples.md' },
+      { text: '指南', link: '../guide/quick-start.md' },
       { text: '基础组件', link: '../components/button.md' },
       { text: 'Form表单', link: '../components/input.md' },
     ],
 
     sidebar: [
+      {
+        text: '指南',
+        items: [
+          { text: '简介', link: '../guide/introduce.md' },
+          { text: '安装', link: '../guide/quick-start.md' }
+        ]
+      },
       {
         text: 'Examples',
         items: [
